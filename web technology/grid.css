@@ -1,0 +1,32 @@
+.student{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows:100px 150px 50px;
+    text-align: center;
+    row-gap: 10px;
+    column-gap: 10px;
+    height: 240px;
+    grid-template-areas:
+    "header header header"
+    "main main content"
+    "footer footer footer";
+}
+.student div{
+    border: 1px solid black;
+}
+#header{
+    grid-area: header;
+}
+#main{
+    grid-area: main;
+}
+#content{
+    grid-area: content;
+}
+#footer{
+    grid-area: footer;
+}
+#float{
+    float:right;
+    width: 100px;
+}

@@ -1,0 +1,260 @@
+<!-- QUESTION 1-->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+</head>
+<body>
+    <h1>Welcome To My Webpage</h1>
+    <p>this is my first html program</p>
+</body>
+</html> -->
+<!--QUESTION 2-->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML tables</title>
+</head>
+<body>
+    <table border="1" cellpading="10" cellspacing="2" >
+        <tr>
+            <th>Name</th>
+            <th>Subjects</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td rowspan="2">priya</td>
+            <td>Python</td>
+            <td>96</td>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td colspan="3">Web Technology-96</td>
+        </tr>
+    </table>
+</body>
+</html> -->
+<!-- QUESTION 3 -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists</title>
+</head>
+<body>
+    <h2>Ordered List</h2>
+    <ol>
+        <li>python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+    </ol>
+    <h2>Unordered list</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Banana</li>
+    </ul>
+    <h2>Description List</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Used to create web page structure.</dd>
+        <dt>CSS</dt>
+        <dd>Used to style the web page.</dd>
+    </dl>
+    <h2>Nested List</h2>
+    <ul>
+        <li>programming language
+            <ul>
+                <li>python</li>
+                <li>c</li>
+                <li>Java</li>
+            </ul>
+        </li>
+        <li>webtechnology
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JS</li>
+            </ul>
+        </li>
+    </ul>
+</body>
+</html> -->
+<!--QUESTION 4-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form>
+
+    Roll Number:
+    <input type="text" name="rollno">
+    <br><br>
+
+    Name:
+    <input type="text" name="name">
+    <br><br>
+
+    Age:
+    <input type="number" name="age">
+    <br><br>
+
+    Gmail:
+    <input type="email" name="email">
+    <br><br>
+
+    Mobile Number:
+    <input type="tel" name="mobile">
+    <br><br>
+
+    Date of Birth:
+    <input type="date" name="dob">
+    <br><br>
+
+    Gender:
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <input type="radio" name="gender"> Other
+    <br><br>
+
+    Course:
+    <select name="course">
+        <option>B.Tech</option>
+        <option>BCA</option>
+        <option>B.Sc</option>
+        <option>MCA</option>
+    </select>
+    <br><br>
+
+    Skills:
+    <input type="checkbox" name="skill1"> Python
+    <input type="checkbox" name="skill2"> HTML
+    <input type="checkbox" name="skill3"> CSS
+    <input type="checkbox" name="skill4"> Java
+    <br><br>
+
+    Address:
+    <br>
+    <textarea rows="4" cols="10"></textarea>
+    <br><br>
+
+    Upload Resume:
+    <input type="file" name="resume">
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
+<!-- QUESTION 5-->
+<!-- <!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            font-family: Arial;
+        }
+
+        /* 2. Element Selector */
+        p {
+            color: blue;
+        }
+
+        /* 3. ID Selector */
+        #heading {
+            color: red;
+        }
+
+        /* 4. Class Selector */
+        .special {
+            background-color: yellow;
+        }
+
+        /* 5. Grouping Selector */
+        h2, h3 {
+            text-align: center;
+        }
+
+        /* 6. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid black;
+        }
+
+        /* 7. Descendant Selector */
+        div p {
+            font-size: 18px;
+        }
+
+        /* 8. Child Selector */
+        div > h3 {
+            color: green;
+        }
+
+        /* 9. Adjacent Sibling Selector */
+        h4 + p {
+            background-color: lightgray;
+        }
+
+        /* 10. General Sibling Selector */
+        h5 ~ p {
+            font-style: italic;
+        }
+
+        /* 11. Pseudo-class Selector */
+        a:hover {
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">CSS Selectors</h1>
+
+    <h2>Welcome to CSS</h2>
+
+    <p>This is an element selector.</p>
+
+    <p class="special">This is a class selector.</p>
+
+    <input type="text" placeholder="Enter your name">
+
+    <div>
+        <h3>Web Technology</h3>
+        <p>This paragraph is inside a div.</p>
+    </div>
+
+    <h4>Adjacent Sibling</h4>
+    <p>This paragraph comes immediately after h4.</p>
+
+    <h5>General Sibling</h5>
+    <p>This is a sibling paragraph.</p>
+    <p>This is another sibling paragraph.</p>
+
+    <a href="#">Move the mouse over this link</a>
+
+</body>
+</html> -->

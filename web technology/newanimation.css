@@ -1,0 +1,40 @@
+div{
+    border-radius: 50px;
+    width:100px;
+    height:100px;
+    background-color: pink;
+    text-align: center;
+    animation:joshna;
+    animation-duration:1s;
+    animation-iteration-count:1;
+    animation-delay:1s;
+    animation-fill-mode: backwards;
+    animation-direction: alternate;
+    border-radius: 50px;
+    text-align: center;
+    line-height: 100px;
+  
+
+}
+div:hover{
+    animation-play-state:paused;
+}
+@keyframes joshna{
+    0%{
+        transform: rotatez(0deg);
+    }
+    25%{
+        transform: rotatez(90deg);
+    
+    }
+    50%{
+        transform: rotateZ(180deg);
+    }
+    75%{
+        transform: rotateZ(270deg);
+    }
+    100%{
+        transform: rotateZ(360deg);
+    }
+
+}

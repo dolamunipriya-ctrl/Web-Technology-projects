@@ -1,0 +1,76 @@
+
+        /*styling the body*/
+        body{
+            background-color:peachpuff;
+            font-family:italic,sans-serif;
+            margin:30px;
+        }
+        /*styling all<h1.elements*/
+        h1{
+            color:blue;
+            text-align:center;
+            font-size:40px;
+        }
+        /*styling all<h3> elements*/
+        h2{
+            color:purple;
+            text-decoration:underline;
+        }
+        /*styling all <p> elements*/
+        p{
+            color:deeppink;
+            font-size:20px;
+            line-height:1;
+        }
+        /*styling all span elements*/
+        span{
+            color:maroon;
+            font-size:20px;
+            line-height:1;
+        }
+        /*styling all links*/
+        a{
+            color:red;
+            text-decoration:none;
+            font-size:18px;
+        }
+        /*stylling list*/
+        ul{
+            color:darkgoldenrod;
+            font-size:18px;
+        }
+        /*styling list items*/
+        li{
+            margin:8px;
+        }
+        /*styling the image*/
+        img{
+            width:500px;
+            border:5px solid goldenrod;
+            border-radius:10px;
+        }
+        /*styling the table*/
+        table{
+            border-collapse:collapse;
+            width:70%;
+        }
+        th{
+            background-color:yellow;
+            color:green;
+            padding:10px;
+        }
+        td{
+            border:1px solid black;
+            padding:10px;
+            text-align:center;
+        }
+        /*styling button*/
+        button{
+            background-color:black;
+            color:white;
+            padding:12px 20px;
+            border:none;
+            border: radius 5px;
+            font-size:16px;
+        }
+

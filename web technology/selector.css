@@ -1,0 +1,52 @@
+/*1.Element selector*/
+        p{
+            color:chocolate;
+        }
+        /*2. class selector*/
+        .highlight{
+            color:whitesmoke;
+            background-color:purple;
+        }
+        /*3.ID selector*/
+         #special{
+        color:mediumvioletred;
+            font-size:25px;
+        }
+         *{
+            border:1px dotted black;
+         }
+         div{
+            background-color:lightblue;
+         }
+         #add,p{
+            background-color:lightgreen;
+         }
+
+         .student{
+            color:blue
+         }
+         .list{
+            border:1px solid red;
+         }
+         [href]{
+            text-decoration:none 
+         }
+         [ href="https://home.com"]{
+            color:green;
+         }
+          [ href^="https://a"]{
+            color:orange;
+         }
+         [ href$=".in"]{
+            color: rgb(230, 70, 230);
+         }
+         [href*="home"]{
+            color:pink;
+         }
+         [href]{
+            text-decoration:none;
+         }
+         div div {
+            color:red;
+         }
+        

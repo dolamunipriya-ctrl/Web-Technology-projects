@@ -1,0 +1,15 @@
+.student{
+    display: flex;
+    flex-direction: row;
+    height: 240px;
+    align-items: flex-start;
+    justify-content: space-between;
+    width:240px;
+    flex-wrap: wrap;
+    text-align: center;
+    gap:20px;
+}
+.student div{
+    width:100px;
+    border:3px dashed red;
+}

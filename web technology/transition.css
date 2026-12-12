@@ -1,0 +1,14 @@
+.box{
+    background-color:green ;
+    width:100px;
+    height:100px;
+    transition-property: background-color,width,height,font-size,transform;
+    transition-duration: 5s;
+    font-size: 20px;
+    transform: translate(0,0)rotate(0deg)scale(1)skew(0deg);
+}
+.box:hover{
+    background-color:yellow;
+    font-size: 20px;
+    transform: translate(300px,100px)rotate(360deg)scale(2)skew(30deg);
+}
